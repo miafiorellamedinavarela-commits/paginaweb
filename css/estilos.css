@@ -1,0 +1,192 @@
+/* ======== Estilo limpio y profesional azul oceánico ======== */
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #022c43;
+  background: linear-gradient(180deg, #011f33 0%, #013a63 50%, #01497c 100%);
+  line-height: 1.6;
+}
+
+/* ======== Encabezado general ======== */
+.site-header {
+  text-align: center;
+  color: #e0f2ff;
+  padding: 60px 10% 30px;
+  background: linear-gradient(180deg, #012a4a 0%, #013a63 100%);
+}
+
+.site-header h1 {
+  font-size: 2.8rem;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 8px;
+}
+
+.main-nav {
+  margin-top: 22px;
+}
+
+.main-nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: #012a4a;
+  background: #eaf4f8;
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.main-nav a:hover {
+  background: #d9f0ff;
+  transform: translateY(-2px);
+}
+
+/* ======== Hero sección ======== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  color: #eaf4f8;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1 1 55%;
+}
+
+.hero-text h2 {
+  font-size: 1.8rem;
+  color: #fff;
+  margin-top: 0;
+}
+
+.hero-text p {
+  max-width: 900px;
+  margin: 12px 0;
+  color: #e1f3ff;
+}
+
+.hero-image {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 90%;
+  max-width: 600px;
+  border-radius: 18px;
+  border: 4px solid rgba(255,255,255,0.1);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+/* ======== Páginas internas ======== */
+.page-header {
+  background: #012a4a;
+  color: #eaf4f8;
+  padding: 24px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.page-header h1 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.volver {
+  text-decoration: none;
+  background: #01497c;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.volver:hover {
+  background: #0369a1;
+}
+
+/* ======== Contenido largo ======== */
+.section-wrap {
+  padding: 40px 10%;
+  min-height: calc(100vh - 200px);
+}
+
+.contenido-largo {
+  background: rgba(255,255,255,0.96);
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  color: #012a4a;
+}
+
+.contenido-largo h2, .contenido-largo h3 {
+  color: #014f86;
+}
+
+.contenido-largo p, .contenido-largo li {
+  color: #053f5e;
+  font-size: 1rem;
+}
+
+/* ======== Fichas y listas ======== */
+.ficha {
+  margin: 18px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(1,47,75,0.1);
+}
+
+/* ======== Imágenes ======== */
+.imagen {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.imagen img {
+  width: 80%;
+  max-width: 900px;
+  border-radius: 12px;
+  border: 4px solid rgba(1,47,75,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ======== Footer ======== */
+.site-footer, .site-footer-small {
+  text-align: center;
+  background: #012a4a;
+  color: #dceefc;
+  padding: 24px 10%;
+  font-size: 0.95rem;
+  margin-top: 40px;
+  letter-spacing: 0.2px;
+}
+
+.site-footer-small {
+  background: #013a63;
+}
+
+/* ======== Responsivo ======== */
+@media (max-width: 900px) {
+  .hero { flex-direction: column; text-align: center; }
+  .hero-text, .hero-image { flex: 1 1 100%; }
+}
+
+@media (max-width: 600px) {
+  .main-nav a { padding: 8px 10px; font-size: 0.9rem; }
+  .contenido-largo { padding: 20px; }
+  .hero-text h2 { font-size: 1.4rem; }
+}
